@@ -1,0 +1,602 @@
+{
+ "id": "bcc-sspsy-aa",
+ "packVersion": 2,
+ "college": "Brookdale Community College",
+ "program": {
+  "code": "SSPSY",
+  "name": "Social Sciences Program, Psychology Option, A.A.",
+  "short": "Psychology A.A.",
+  "kind": "transfer",
+  "credits": "60",
+  "dept": "Psychology",
+  "url": "https://catalog.brookdalecc.edu/programs/SSPSY",
+  "retrieved": "November 21, 2026",
+  "minGrade": "The program page states no minimum grade rule. Transfer schools usually require a C or higher for a class to count; confirm with your advisor.",
+  "catalog": "2026-27"
+ },
+ "brand": "Brookdale Pathway Planner",
+ "hero": {
+  "title": "Plan the route from your first class to your psychology degree.",
+  "sub": "Look at the work a psychology degree can lead to, then build the semester plan and transfer plan that get you there. Bring the finished plan to your advisor.",
+  "goal": "Bachelor's degree in psychology",
+  "goalDone": "Your plan is ready for advising.",
+  "goalTodo": "Finish the steps to complete your plan."
+ },
+ "steps": [
+  {
+   "id": "careers",
+   "type": "careers",
+   "nav": "Careers",
+   "color": "navy",
+   "title": "Choose 3 to 6 careers that interest you",
+   "intro": "Most of these careers need a bachelor's degree, and several need a master's or doctorate. Pick the ones that sound like work you'd enjoy. Your picks suggest which psychology choice to make in step 2."
+  },
+  {
+   "id": "plan",
+   "type": "plan",
+   "nav": "Course plan",
+   "color": "green",
+   "title": "Build your semester-by-semester plan",
+   "intro": "This is the catalog's suggested sequence. Most of your general education classes are your choice from a list, and the notes show what the catalog recommends. Check off what you've passed, and move a class to another term if you need to."
+  },
+  {
+   "id": "transfer",
+   "type": "transfer",
+   "nav": "Transfer",
+   "color": "teal",
+   "title": "Plan your transfer to a four-year school",
+   "intro": "This option prepares you to transfer into a bachelor's program in psychology. Choose the schools you're considering so you can check how each class transfers."
+  },
+  {
+   "id": "experience",
+   "type": "experience",
+   "nav": "Experience",
+   "color": "red",
+   "title": "Plan experience outside the classroom",
+   "intro": "Graduate programs and employers in this field look for experience with people and with research."
+  },
+  {
+   "id": "review",
+   "type": "review",
+   "nav": "Review and print",
+   "color": "ink",
+   "title": "Review, save, and print",
+   "intro": "This is the plan you'll bring to advising. Save it to keep working later, print it, or download a copy."
+  }
+ ],
+ "groups": {
+  "ge": {
+   "name": "General Education",
+   "tag": "GE",
+   "credits": 47
+  },
+  "cs": {
+   "name": "Career Studies",
+   "tag": "CS",
+   "credits": 13
+  }
+ },
+ "load": {
+  "min": 12,
+  "max": 18
+ },
+ "courses": {
+  "ENGL121": {
+   "t": "English Composition: The Writing Process",
+   "cr": 3,
+   "grp": "ge",
+   "preText": "ENGL 095 (C or higher) or college placement"
+  },
+  "ENGL122": {
+   "t": "English Composition: Writing and Research",
+   "cr": 3,
+   "grp": "ge",
+   "pre": [
+    "ENGL121"
+   ]
+  },
+  "SPCH115": {
+   "t": "Public Speaking",
+   "cr": 3,
+   "grp": "ge",
+   "preText": "Foundational studies requirement in reading"
+  },
+  "LAB": {
+   "t": "Science with lab",
+   "cr": 4,
+   "grp": "ge",
+   "ph": true,
+   "short": "Lab science",
+   "phNote": "Your choice of a 4-credit lab science. The catalog recommends BIOL 108 Human Biology, ENVR 107 Environmental Science, CHEM 116 Chemistry in Life, or PHYS 111 General Physics I."
+  },
+  "MATH": {
+   "t": "Mathematics",
+   "cr": 4,
+   "grp": "ge",
+   "ph": true,
+   "short": "Mathematics",
+   "phNote": "Your choice of a 4-credit math class. The catalog recommends MATH 131 Statistics, MATH 151 Intermediate Algebra, or MATH 145 Algebraic Modeling. Many bachelor's programs in psychology expect statistics."
+  },
+  "MSCI": {
+   "t": "Mathematics or Science",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Math or science",
+   "phNote": "The catalog recommends MATH 136 Mathematics for the Liberal Arts or ENVR 108 Principles of Sustainability."
+  },
+  "MST": {
+   "t": "Mathematics, Science, or Technological Competency",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Math/Science/Tech",
+   "phNote": "The catalog recommends COMP 129 Information Technology or COMP 126 Computer Logic and Design. You must complete 0 to 4 credits of technological competency; it can be waived by a proficiency exam or comparable coursework."
+  },
+  "HUM1": {
+   "t": "Humanities: philosophy",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Humanities (philosophy)",
+   "phNote": "The catalog recommends one of PHIL 105 Critical Thinking, PHIL 115 Introduction to Philosophy, or PHIL 227 Introduction to Ethics."
+  },
+  "HUM2": {
+   "t": "Humanities: literature",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Humanities (literature)",
+   "phNote": "The catalog recommends one of ENGL 155 The Short Story, ENGL 235 World Literature I, ENGL 236 World Literature II, or ENGL 245 American Literature I."
+  },
+  "HUM3": {
+   "t": "Humanities: arts",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Humanities (arts)",
+   "phNote": "The catalog recommends one of ARTH 105 Art Appreciation, CINE 105 Film Appreciation, or MUSI 115 History of Classical Music."
+  },
+  "PSYC217": {
+   "t": "Social Psychology",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "SOCS": {
+   "t": "Social Sciences",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Social sciences",
+   "phNote": "The catalog recommends ECON 105, ANTH 105, SOCI 101, SOCI 215, POLI 105, or GEOG 115."
+  },
+  "HIST1": {
+   "t": "History",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "History",
+   "phNote": "Choose from HIST 105, HIST 106, HIST 135, HIST 136, or HIST 137. You need two history classes (6 credits)."
+  },
+  "HIST2": {
+   "t": "History",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "History",
+   "phNote": "Your second history class."
+  },
+  "CGA": {
+   "t": "Cultural and Global Awareness choice",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Cultural and global",
+   "phNote": "Select PSYC 225 or PSYC 228.",
+   "pick": [
+    "PSYC225",
+    "PSYC228"
+   ]
+  },
+  "PSYC225": {
+   "t": "Human Sexuality",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "PSYC228": {
+   "t": "Cross-Cultural Psychology",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "PSYC108": {
+   "t": "Introduction to Psychology",
+   "cr": 3,
+   "grp": "cs",
+   "note": "Take this in your first term. Other psychology classes build on it."
+  },
+  "PSYC247": {
+   "t": "Quantitative Methods in Psychology",
+   "cr": 4,
+   "grp": "cs",
+   "note": "Check its math prerequisite in the catalog when you choose your math class."
+  },
+  "DEV": {
+   "t": "Human development choice",
+   "cr": 3,
+   "grp": "cs",
+   "ph": true,
+   "short": "Development choice",
+   "phNote": "Select one of the four development classes.",
+   "pick": [
+    "PSYC206",
+    "PSYC207",
+    "PSYC226",
+    "PSYC208"
+   ]
+  },
+  "PSYC206": {
+   "t": "Human Growth Development I",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC207": {
+   "t": "Human Growth and Development II",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC226": {
+   "t": "Adolescent Psychology",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC208": {
+   "t": "Life Span Development",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "CSC": {
+   "t": "Career studies choice",
+   "cr": 3,
+   "grp": "cs",
+   "ph": true,
+   "short": "Psychology choice",
+   "phNote": "Select one. Your career picks in step 1 suggest which.",
+   "pick": [
+    "PSYC205",
+    "PSYC209",
+    "PSYC216",
+    "PSYC218",
+    "PSYC219"
+   ]
+  },
+  "PSYC205": {
+   "t": "Industrial/Organizational Psychology",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC209": {
+   "t": "Theories of Personality",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC216": {
+   "t": "Abnormal Psychology",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC218": {
+   "t": "Educational Psychology",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "PSYC219": {
+   "t": "Positive Psychology",
+   "cr": 3,
+   "grp": "cs",
+   "off": [
+    "S"
+   ],
+   "offNote": "Spring only"
+  }
+ },
+ "slots": [
+  "Fall, year one",
+  "Spring, year one",
+  "Summer, year one",
+  "Fall, year two",
+  "Spring, year two",
+  "Summer, year two"
+ ],
+ "sequence": [
+  {
+   "c": "PSYC108",
+   "slot": 0
+  },
+  {
+   "c": "ENGL121",
+   "slot": 0
+  },
+  {
+   "c": "HUM1",
+   "slot": 0
+  },
+  {
+   "c": "MATH",
+   "slot": 0
+  },
+  {
+   "c": "PSYC217",
+   "slot": 1
+  },
+  {
+   "c": "MST",
+   "slot": 1
+  },
+  {
+   "c": "DEV",
+   "slot": 1
+  },
+  {
+   "c": "ENGL122",
+   "slot": 1
+  },
+  {
+   "c": "LAB",
+   "slot": 1
+  },
+  {
+   "c": "PSYC247",
+   "slot": 3
+  },
+  {
+   "c": "SPCH115",
+   "slot": 3
+  },
+  {
+   "c": "MSCI",
+   "slot": 3
+  },
+  {
+   "c": "HIST1",
+   "slot": 3
+  },
+  {
+   "c": "HUM2",
+   "slot": 3
+  },
+  {
+   "c": "CSC",
+   "slot": 4
+  },
+  {
+   "c": "HUM3",
+   "slot": 4
+  },
+  {
+   "c": "SOCS",
+   "slot": 4
+  },
+  {
+   "c": "HIST2",
+   "slot": 4
+  },
+  {
+   "c": "CGA",
+   "slot": 4
+  }
+ ],
+ "entry": [
+  "The suggested sequence is the catalog's example. Individual plans vary, so see a counselor.",
+  "This planner loaded the program page only. Check each class's prerequisites in the catalog before you move it to a different term.",
+  "Confirm with your advisor which terms each class runs. The catalog marks Positive Psychology (PSYC 219) as Spring only."
+ ],
+ "advice": [
+  {
+   "text": "Quantitative Methods in Psychology (PSYC 247) is in fall of year two. Choose your first-year math class with its prerequisite in mind, and ask your advisor whether MATH 131 Statistics is the best fit."
+  },
+  {
+   "text": "The catalog recommends spreading your three humanities classes across philosophy, literature, and the arts."
+  }
+ ],
+ "careers": {
+  "min": 3,
+  "max": 6,
+  "more": {
+   "label": "Occupational Outlook Handbook: psychologists",
+   "url": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"
+  },
+  "list": [
+   {
+    "id": "clin",
+    "name": "Clinical or counseling psychologist",
+    "desc": "Assesses and treats mental and emotional disorders. Requires a doctorate and a license.",
+    "courses": [
+     "PSYC216"
+    ]
+   },
+   {
+    "id": "mhc",
+    "name": "Mental health counselor",
+    "desc": "Helps people manage anxiety, depression, grief, and life changes. Requires a master's degree and a license.",
+    "courses": [
+     "PSYC216",
+     "PSYC209"
+    ]
+   },
+   {
+    "id": "sud",
+    "name": "Substance use counselor",
+    "desc": "Supports people recovering from addiction, in clinics, hospitals, and community programs.",
+    "courses": [
+     "PSYC216"
+    ]
+   },
+   {
+    "id": "schpsy",
+    "name": "School psychologist",
+    "desc": "Evaluates students' learning and behavior needs and plans support with teachers and families. Requires graduate study.",
+    "courses": [
+     "PSYC218"
+    ]
+   },
+   {
+    "id": "schc",
+    "name": "School counselor",
+    "desc": "Advises students on classes, careers, and personal concerns. Requires a master's degree.",
+    "courses": [
+     "PSYC218"
+    ]
+   },
+   {
+    "id": "sw",
+    "name": "Social worker",
+    "desc": "Connects people and families with services and helps them through hard situations."
+   },
+   {
+    "id": "case",
+    "name": "Case manager",
+    "desc": "Coordinates care and services for clients of a hospital, agency, or nonprofit."
+   },
+   {
+    "id": "aba",
+    "name": "Behavior technician",
+    "desc": "Carries out behavior plans for children and adults, often with autism, under a supervisor's direction."
+   },
+   {
+    "id": "io",
+    "name": "Industrial-organizational psychologist",
+    "desc": "Applies psychology to hiring, training, and workplace morale. Usually requires a master's degree.",
+    "courses": [
+     "PSYC205"
+    ]
+   },
+   {
+    "id": "hr",
+    "name": "Human resources specialist",
+    "desc": "Recruits, hires, and supports employees.",
+    "courses": [
+     "PSYC205"
+    ]
+   },
+   {
+    "id": "mr",
+    "name": "Market research analyst",
+    "desc": "Studies what people buy and why, using surveys and data."
+   },
+   {
+    "id": "res",
+    "name": "Research assistant",
+    "desc": "Collects and analyzes data for studies at a university, hospital, or company.",
+    "courses": [
+     "PSYC209"
+    ]
+   },
+   {
+    "id": "well",
+    "name": "Wellness or life coach",
+    "desc": "Helps people set goals and build habits that improve well-being.",
+    "courses": [
+     "PSYC219"
+    ]
+   },
+   {
+    "id": "child",
+    "name": "Child development specialist",
+    "desc": "Works with young children and families in early intervention, childcare, or hospital programs.",
+    "courses": [
+     "PSYC218"
+    ]
+   }
+  ]
+ },
+ "transfer": {
+  "designed": true,
+  "schools": [
+   {
+    "id": "rutgers",
+    "name": "Rutgers University",
+    "loc": "New Brunswick, Newark, Camden"
+   },
+   {
+    "id": "monmouth",
+    "name": "Monmouth University",
+    "loc": "West Long Branch"
+   },
+   {
+    "id": "stockton",
+    "name": "Stockton University",
+    "loc": "Galloway"
+   },
+   {
+    "id": "kean",
+    "name": "Kean University",
+    "loc": "Union"
+   },
+   {
+    "id": "montclair",
+    "name": "Montclair State University",
+    "loc": "Montclair"
+   },
+   {
+    "id": "tcnj",
+    "name": "The College of New Jersey (TCNJ)",
+    "loc": "Ewing"
+   }
+  ],
+  "timing": [
+   "Right after Brookdale",
+   "Before finishing the degree",
+   "After a break for work",
+   "Not sure yet"
+  ],
+  "todo": [
+   "I looked up my classes on NJ Transfer for each school I chose",
+   "I checked each school's GPA and course requirements for my major",
+   "I met with a Brookdale transfer counselor",
+   "I know each school's transfer application deadline"
+  ],
+  "links": [
+   {
+    "label": "NJ Transfer (course equivalencies)",
+    "url": "https://www.njtransfer.org/"
+   },
+   {
+    "label": "Brookdale transfer agreements by program",
+    "url": "https://www.brookdalecc.edu/transfer-agreements-by-academic-program/"
+   }
+  ],
+  "tip": "The catalog describes this degree as a preferred pathway for students pursuing a bachelor's in psychology through Brookdale's University Partnerships. Ask a transfer counselor which partner programs are available.",
+  "yesSub": "Bachelor's degree in psychology",
+  "majorHint": "For example: Psychology, Social Work, Human Services",
+  "noNote": "This option is designed for transfer, and most careers in psychology require at least a bachelor's degree. If you don't plan to transfer, ask your advisor whether a different program fits your goal better."
+ },
+ "experience": {
+  "when": [
+   "Summer after year one",
+   "During year two",
+   "Summer after year two"
+  ],
+  "types": [
+   "Volunteering at a crisis line, shelter, or community agency",
+   "Research with a faculty member",
+   "Job as a behavior technician or aide",
+   "Peer tutoring or mentoring",
+   "Psychology club or honor society",
+   "Job shadowing or informational interviews"
+  ],
+  "hours": [
+   "Up to 10",
+   "10 to 20",
+   "20 to 30",
+   "30 or more"
+  ],
+  "callout": "Good to know: a license to practice as a psychologist or counselor requires graduate study. An associate or bachelor's degree is the first step, so plan your transfer with graduate school in mind if that is your goal.",
+  "yesSub": "I want experience before I transfer",
+  "noNote": "Experience with people or research strengthens a transfer or graduate school application. Even a few volunteer hours a week counts."
+ },
+ "drafted": [
+  "careers",
+  "transfer schools"
+ ],
+ "questions": []
+}

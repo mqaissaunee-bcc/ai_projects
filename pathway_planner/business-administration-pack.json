@@ -1,0 +1,700 @@
+{
+ "id": "bcc-busad-as",
+ "packVersion": 2,
+ "college": "Brookdale Community College",
+ "program": {
+  "code": "BUSAD",
+  "name": "Business Administration Program, A.S.",
+  "short": "Business Administration A.S.",
+  "kind": "transfer",
+  "credits": "60",
+  "dept": "Business Management",
+  "url": "https://catalog.brookdalecc.edu/programs/BUSAD",
+  "retrieved": "November 21, 2026",
+  "minGrade": "A grade of C or higher is required in all career studies courses.",
+  "catalog": "2026-27"
+ },
+ "brand": "Brookdale Pathway Planner",
+ "hero": {
+  "title": "Plan the route from your first class to your business degree.",
+  "sub": "Look at the kinds of work a business degree leads to, then build the semester plan and transfer plan that get you there. Bring the finished plan to your advisor.",
+  "goal": "Bachelor's degree in business",
+  "goalDone": "Your plan is ready for advising.",
+  "goalTodo": "Finish the steps to complete your plan."
+ },
+ "steps": [
+  {
+   "id": "careers",
+   "type": "careers",
+   "nav": "Careers",
+   "color": "navy",
+   "title": "Choose 3 to 6 careers that interest you",
+   "intro": "These are kinds of work people do with a bachelor's degree in business. Pick the ones that sound like work you'd enjoy. Your picks suggest which career studies classes to choose in step 2."
+  },
+  {
+   "id": "plan",
+   "type": "plan",
+   "nav": "Course plan",
+   "color": "green",
+   "title": "Build your semester-by-semester plan",
+   "intro": "This is the catalog's suggested sequence. Two of your classes are your choice from the career studies list, and several general education classes are a choice between two or three. Pick them here, check off what you've passed, and move a class to another term if you need to."
+  },
+  {
+   "id": "transfer",
+   "type": "transfer",
+   "nav": "Transfer",
+   "color": "teal",
+   "title": "Plan your transfer to a four-year school",
+   "intro": "This degree is built for transfer. Four-year business schools differ on which math they want, so choose your target schools before you choose your math and career studies classes."
+  },
+  {
+   "id": "experience",
+   "type": "experience",
+   "nav": "Experience",
+   "color": "red",
+   "title": "Plan experience outside the classroom",
+   "intro": "Internships, part-time jobs, and clubs give you something to talk about in a transfer essay and a first interview."
+  },
+  {
+   "id": "review",
+   "type": "review",
+   "nav": "Review and print",
+   "color": "ink",
+   "title": "Review, save, and print",
+   "intro": "This is the plan you'll bring to advising. Save it to keep working later, print it, or download a copy."
+  }
+ ],
+ "groups": {
+  "ge": {
+   "name": "General Education",
+   "tag": "GE",
+   "credits": "32-33"
+  },
+  "cs": {
+   "name": "Career Studies",
+   "tag": "CS",
+   "credits": "27-30"
+  },
+  "el": {
+   "name": "Elective",
+   "tag": "EL"
+  }
+ },
+ "load": {
+  "min": 12,
+  "max": 18
+ },
+ "courses": {
+  "ENGL121": {
+   "t": "English Composition: The Writing Process",
+   "cr": 3,
+   "grp": "ge",
+   "preText": "ENGL 095 (C or higher) or college placement"
+  },
+  "ENGL122": {
+   "t": "English Composition: Writing and Research",
+   "cr": 3,
+   "grp": "ge",
+   "pre": [
+    "ENGL121"
+   ]
+  },
+  "SPCH115": {
+   "t": "Public Speaking",
+   "cr": 3,
+   "grp": "ge",
+   "preText": "Foundational studies requirement in reading"
+  },
+  "MATHA": {
+   "t": "Algebraic Modeling or Intermediate Algebra",
+   "cr": 4,
+   "grp": "ge",
+   "ph": true,
+   "short": "First math choice",
+   "phNote": "The catalog requires MATH 145 or MATH 151. Your math placement decides where you start.",
+   "pick": [
+    "MATH145",
+    "MATH151"
+   ]
+  },
+  "MATH145": {
+   "t": "Algebraic Modeling",
+   "cr": 4,
+   "grp": "ge"
+  },
+  "MATH151": {
+   "t": "Intermediate Algebra",
+   "cr": 4,
+   "grp": "ge"
+  },
+  "MATHB": {
+   "t": "College Algebra & Trigonometry or Mathematics for Management",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Second math choice",
+   "phNote": "MATH 152 (4 credits) or MATH 156 (3 credits). If you take MATH 152 you do not need the 1-credit free elective. Planning on calculus for Rutgers? Ask your advisor which of these leads to it.",
+   "pick": [
+    "MATH152",
+    "MATH156"
+   ]
+  },
+  "MATH152": {
+   "t": "College Algebra & Trigonometry",
+   "cr": 4,
+   "grp": "ge"
+  },
+  "MATH156": {
+   "t": "Mathematics for Management and the Social Sciences",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "COMP129": {
+   "t": "Information Technology",
+   "cr": 3,
+   "grp": "ge",
+   "note": "Rutgers New Brunswick requires COMP 129 together with COMP 128 and MATH 171."
+  },
+  "LAB": {
+   "t": "General Education lab science",
+   "cr": 4,
+   "grp": "ge",
+   "ph": true,
+   "short": "Lab science",
+   "phNote": "Your choice of a 4-credit lab science from the general education list."
+  },
+  "HUMH": {
+   "t": "Humanities: history choice",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "History choice",
+   "phNote": "Select one of the four history classes the catalog lists.",
+   "pick": [
+    "HIST105",
+    "HIST106",
+    "HIST135",
+    "HIST136"
+   ]
+  },
+  "HIST105": {
+   "t": "World Civilization I",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "HIST106": {
+   "t": "World Civilization II",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "HIST135": {
+   "t": "American Civilization I",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "HIST136": {
+   "t": "American Civilization II",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "SOCS": {
+   "t": "Social Science choice",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Social science",
+   "phNote": "Select one. The catalog's suggested sequence shows PSYC 108.",
+   "pick": [
+    "PSYC108",
+    "POLI105",
+    "SOCI101"
+   ]
+  },
+  "PSYC108": {
+   "t": "Introduction to Psychology",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "POLI105": {
+   "t": "American National Government",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "SOCI101": {
+   "t": "Principles of Sociology",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "HSS": {
+   "t": "Humanities or Social Science choice",
+   "cr": 3,
+   "grp": "ge",
+   "ph": true,
+   "short": "Ethics or Sociology",
+   "phNote": "Select PHIL 227 or SOCI 101. If you already used SOCI 101 for your social science choice, take PHIL 227 here.",
+   "pick": [
+    "PHIL227",
+    "SOCI101"
+   ]
+  },
+  "PHIL227": {
+   "t": "Introduction to Ethics",
+   "cr": 3,
+   "grp": "ge"
+  },
+  "ACCT101": {
+   "t": "Principles of Accounting I",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "ACCT102": {
+   "t": "Principles of Accounting II",
+   "cr": 3,
+   "grp": "cs",
+   "note": "Follows ACCT 101. Confirm the prerequisite in the catalog."
+  },
+  "BUSI105": {
+   "t": "Introduction to Business",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "BUSI205": {
+   "t": "Principles of Management",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "ECON105": {
+   "t": "Macro Economics",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "ECON106": {
+   "t": "Micro Economics",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "ECON225": {
+   "t": "Business Statistics",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "ACCT112": {
+   "t": "Managerial Accounting",
+   "cr": 3,
+   "grp": "cs",
+   "off": [
+    "S"
+   ],
+   "offNote": "Spring only"
+  },
+  "BUSI145": {
+   "t": "Fundamentals of Finance",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "BUSI221": {
+   "t": "Business Law I",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "BUSI222": {
+   "t": "Business Law II",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "BUSI246": {
+   "t": "Principles of Supply Chain Management",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "HOSP130": {
+   "t": "Introduction to Sports Management",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "MATH153": {
+   "t": "Pre-Calculus Mathematics",
+   "cr": 4,
+   "grp": "cs"
+  },
+  "MATH171": {
+   "t": "Calculus I",
+   "cr": 4,
+   "grp": "cs",
+   "note": "Rutgers New Brunswick requires MATH 171. Rutgers Newark and Camden-Freehold accept it in place of MATH 176."
+  },
+  "MATH176": {
+   "t": "Calculus with Business Applications",
+   "cr": 4,
+   "grp": "cs",
+   "note": "Required by Rutgers Newark and Camden-Freehold."
+  },
+  "MRKT101": {
+   "t": "Introduction to Marketing",
+   "cr": 3,
+   "grp": "cs"
+  },
+  "COMP128": {
+   "t": "Fundamentals of Programming",
+   "cr": 1,
+   "grp": "cs",
+   "note": "1 credit. Rutgers New Brunswick requires it with COMP 129 and MATH 171."
+  },
+  "CSC1": {
+   "t": "Career studies choice",
+   "cr": 3,
+   "grp": "cs",
+   "ph": true,
+   "short": "Career studies choice",
+   "phNote": "You need 6 to 9 credits from the career studies list. Choose with your transfer school in mind.",
+   "pick": [
+    "ACCT112",
+    "BUSI145",
+    "BUSI221",
+    "BUSI222",
+    "BUSI246",
+    "HOSP130",
+    "MATH153",
+    "MATH171",
+    "MATH176",
+    "MRKT101"
+   ]
+  },
+  "CSC2": {
+   "t": "Career studies choice",
+   "cr": 3,
+   "grp": "cs",
+   "ph": true,
+   "short": "Career studies choice",
+   "phNote": "Second choice from the career studies list. COMP 128 (1 credit) is also on the list; ask your advisor how to fit it in if Rutgers New Brunswick is your goal.",
+   "pick": [
+    "ACCT112",
+    "BUSI145",
+    "BUSI221",
+    "BUSI222",
+    "BUSI246",
+    "HOSP130",
+    "MATH153",
+    "MATH171",
+    "MATH176",
+    "MRKT101"
+   ]
+  },
+  "ELEC": {
+   "t": "Free elective",
+   "cr": 1,
+   "grp": "el",
+   "ph": true,
+   "short": "Elective",
+   "phNote": "0 to 1 credit, only if you need it to reach 60."
+  }
+ },
+ "slots": [
+  "Fall, year one",
+  "Spring, year one",
+  "Summer, year one",
+  "Fall, year two",
+  "Spring, year two",
+  "Summer, year two"
+ ],
+ "sequence": [
+  {
+   "c": "BUSI105",
+   "slot": 0
+  },
+  {
+   "c": "COMP129",
+   "slot": 0
+  },
+  {
+   "c": "ECON105",
+   "slot": 0
+  },
+  {
+   "c": "ENGL121",
+   "slot": 0
+  },
+  {
+   "c": "MATHA",
+   "slot": 0
+  },
+  {
+   "c": "ACCT101",
+   "slot": 1
+  },
+  {
+   "c": "BUSI205",
+   "slot": 1
+  },
+  {
+   "c": "ECON106",
+   "slot": 1
+  },
+  {
+   "c": "ENGL122",
+   "slot": 1
+  },
+  {
+   "c": "MATHB",
+   "slot": 1
+  },
+  {
+   "c": "ACCT102",
+   "slot": 3
+  },
+  {
+   "c": "HUMH",
+   "slot": 3
+  },
+  {
+   "c": "SOCS",
+   "slot": 3
+  },
+  {
+   "c": "SPCH115",
+   "slot": 3
+  },
+  {
+   "c": "CSC1",
+   "slot": 3
+  },
+  {
+   "c": "ECON225",
+   "slot": 4
+  },
+  {
+   "c": "LAB",
+   "slot": 4
+  },
+  {
+   "c": "HSS",
+   "slot": 4
+  },
+  {
+   "c": "CSC2",
+   "slot": 4
+  },
+  {
+   "c": "ELEC",
+   "slot": 4
+  }
+ ],
+ "entry": [
+  "The suggested sequence assumes you have met all foundational studies requirements and prerequisites. Your math placement decides whether you start in MATH 145 or MATH 151.",
+  "This planner loaded the program page only. Check each class's prerequisites in the catalog before you move it to a different term.",
+  "Confirm with your advisor which terms each class runs. The catalog marks Managerial Accounting (ACCT 112) as Spring only."
+ ],
+ "advice": [
+  {
+   "text": "Rutgers New Brunswick requires MATH 171, COMP 129, and COMP 128. Rutgers Newark and Camden-Freehold require MATH 176 and will accept MATH 171. Decide on a target school early, because calculus has math prerequisites that take more than one term."
+  },
+  {
+   "text": "The catalog's sequence uses PSYC 108 as the social science choice. If you plan to use SOCI 101 there instead, take PHIL 227 for the humanities or social science choice."
+  }
+ ],
+ "careers": {
+  "min": 3,
+  "max": 6,
+  "more": {
+   "label": "Occupational Outlook Handbook: business and financial occupations",
+   "url": "https://www.bls.gov/ooh/business-and-financial/home.htm"
+  },
+  "list": [
+   {
+    "id": "acct",
+    "name": "Accountant or auditor",
+    "desc": "Prepares and checks financial records, and helps organizations and people meet tax and reporting rules.",
+    "courses": [
+     "ACCT112"
+    ]
+   },
+   {
+    "id": "fin",
+    "name": "Financial analyst",
+    "desc": "Studies financial data to guide investment and budgeting decisions.",
+    "courses": [
+     "BUSI145",
+     "MATH176"
+    ]
+   },
+   {
+    "id": "bank",
+    "name": "Banker or loan officer",
+    "desc": "Helps people and businesses borrow, save, and manage money.",
+    "courses": [
+     "BUSI145"
+    ]
+   },
+   {
+    "id": "mkt",
+    "name": "Marketing specialist",
+    "desc": "Researches customers and plans how products are priced, promoted, and sold.",
+    "courses": [
+     "MRKT101"
+    ]
+   },
+   {
+    "id": "sales",
+    "name": "Sales manager",
+    "desc": "Sets sales goals, trains a team, and builds relationships with major customers.",
+    "courses": [
+     "MRKT101"
+    ]
+   },
+   {
+    "id": "hr",
+    "name": "Human resources specialist",
+    "desc": "Recruits, hires, and supports employees, and handles pay and benefits questions."
+   },
+   {
+    "id": "ops",
+    "name": "Operations manager",
+    "desc": "Keeps the day-to-day work of an organization running on time and on budget.",
+    "courses": [
+     "BUSI246"
+    ]
+   },
+   {
+    "id": "scm",
+    "name": "Supply chain or logistics analyst",
+    "desc": "Plans how materials and products move from suppliers to customers.",
+    "courses": [
+     "BUSI246"
+    ]
+   },
+   {
+    "id": "mgmt",
+    "name": "Management analyst or consultant",
+    "desc": "Advises organizations on how to work more efficiently."
+   },
+   {
+    "id": "pm",
+    "name": "Project manager",
+    "desc": "Plans a project's schedule, budget, and people, and sees it through to delivery."
+   },
+   {
+    "id": "own",
+    "name": "Small business owner",
+    "desc": "Starts and runs a company, handling everything from financing to customers.",
+    "courses": [
+     "BUSI221",
+     "BUSI145"
+    ]
+   },
+   {
+    "id": "sport",
+    "name": "Sports or event manager",
+    "desc": "Runs the business side of teams, venues, and events.",
+    "courses": [
+     "HOSP130"
+    ]
+   },
+   {
+    "id": "law",
+    "name": "Contracts or compliance specialist",
+    "desc": "Reviews agreements and makes sure a company follows laws and regulations.",
+    "courses": [
+     "BUSI221",
+     "BUSI222"
+    ]
+   },
+   {
+    "id": "teach",
+    "name": "Business teacher",
+    "desc": "Teaches business subjects in middle or high school after a bachelor's degree and teaching certification."
+   }
+  ]
+ },
+ "transfer": {
+  "designed": true,
+  "schools": [
+   {
+    "id": "rutgers",
+    "name": "Rutgers University",
+    "loc": "New Brunswick, Newark, Camden",
+    "primary": true,
+    "note": "The catalog lists specific math and computing requirements for each Rutgers campus. See the advice in step 2."
+   },
+   {
+    "id": "monmouth",
+    "name": "Monmouth University",
+    "loc": "West Long Branch"
+   },
+   {
+    "id": "stockton",
+    "name": "Stockton University",
+    "loc": "Galloway"
+   },
+   {
+    "id": "kean",
+    "name": "Kean University",
+    "loc": "Union"
+   },
+   {
+    "id": "montclair",
+    "name": "Montclair State University",
+    "loc": "Montclair"
+   },
+   {
+    "id": "rowan",
+    "name": "Rowan University",
+    "loc": "Glassboro"
+   }
+  ],
+  "timing": [
+   "Right after Brookdale",
+   "Before finishing the degree",
+   "After a break for work",
+   "Not sure yet"
+  ],
+  "todo": [
+   "I looked up my classes on NJ Transfer for each school I chose",
+   "I checked each school's GPA and course requirements for my major",
+   "I met with a Brookdale transfer counselor",
+   "I know each school's transfer application deadline"
+  ],
+  "links": [
+   {
+    "label": "NJ Transfer (course equivalencies)",
+    "url": "https://www.njtransfer.org/"
+   },
+   {
+    "label": "Brookdale transfer agreements by program",
+    "url": "https://www.brookdalecc.edu/transfer-agreements-by-academic-program/"
+   }
+  ],
+  "tip": "Business schools differ most on math. Check each target school's calculus requirement before you choose between MATH 152 and MATH 156, and before you pick career studies classes.",
+  "yesSub": "Bachelor's degree in business",
+  "majorHint": "For example: Accounting, Finance, Marketing, Management",
+  "noNote": "This degree is designed for transfer. If you want to go straight to work after Brookdale, ask your advisor whether the Business Program A.A.S. fits your goal better."
+ },
+ "experience": {
+  "when": [
+   "Summer after year one",
+   "During year two",
+   "Summer after year two"
+  ],
+  "types": [
+   "Paid internship",
+   "Part-time job in an office, bank, or store",
+   "Student club or business competition",
+   "Volunteer tax help or bookkeeping for a nonprofit",
+   "Job shadowing or informational interviews",
+   "Running your own small venture"
+  ],
+  "hours": [
+   "Up to 10",
+   "10 to 20",
+   "20 to 30",
+   "30 or more"
+  ],
+  "callout": "Good to know: becoming a Certified Public Accountant (CPA) takes a bachelor's degree plus additional credits and an exam. If accounting is your goal, mention it to your advisor now so your transfer plan accounts for it.",
+  "yesSub": "I want experience before I transfer",
+  "noNote": "Experience outside class strengthens a transfer application. If an internship won't fit, a campus club or a part-time job still counts."
+ },
+ "drafted": [
+  "careers",
+  "transfer schools"
+ ],
+ "questions": []
+}
