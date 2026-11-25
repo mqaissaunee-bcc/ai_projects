@@ -297,9 +297,35 @@ textarea.code{width:100%;min-height:240px;font:13px/1.5 var(--mono);border:1px s
 .sum th,.sum td{text-align:left;padding:7px 12px;border-bottom:1px solid var(--line)}
 .sum th{font-size:12.5px;color:var(--ink-2)}
 .rv{display:grid;gap:8px;margin:0 0 18px;max-width:50em}
+
+.sum.terms{width:100%}.sum.terms td{vertical-align:middle}
+.sum.terms input[type=checkbox]{width:18px;height:18px;accent-color:var(--green-b)}
+.sum.terms .tvn{width:100%;min-width:120px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 8px;font-size:13.5px}
+.sum.terms td:first-child{font-size:14px}
+
+.addbox{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px 18px;margin:18px 0}
+.addbox h4,.logh{font-size:17px;margin:0 0 10px}
+.addbox .form2{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.addbox .form2{grid-template-columns:1fr}}
+.sum.terms .use{font-size:13px;color:var(--ink-2)}
+.sum.terms tr.cf td{background:rgba(198,43,58,.07);border-left:4px solid var(--red);font-size:14.5px}
+.sum.terms .cfb{display:inline-flex;gap:8px;margin-left:8px;vertical-align:middle}
+.res .small{font-size:12.5px;color:var(--ink-2)}
+.wn-btn{position:relative;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;white-space:nowrap}
+.wn-btn .n{display:none;min-width:20px;height:20px;border-radius:10px;background:var(--red);color:#fff;font:700 12px/20px var(--mono);text-align:center;padding:0 5px}
+.wn-btn.has{border-color:var(--red)}.wn-btn.has .n{display:inline-block}
+.wn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 62px);right:max(20px,calc((100vw - 1240px)/2 + 20px));z-index:70;width:min(440px,calc(100vw - 32px));max-height:min(70vh,640px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px}
+.wn-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}.wn-h h2{font-size:20px}
+.wn ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.wn li{border-left:3px solid var(--line);padding:2px 0 2px 12px;font-size:15px}.wn li.new{border-left-color:var(--green-b)}
+.wn li p{margin:2px 0 0;color:var(--ink-2);font-size:14.5px;line-height:1.45}
+.wn-d{display:block;font-size:12.5px;color:var(--ink-2);margin-bottom:2px}.wn-d .pill{margin-left:4px}
+@media (max-width:640px){.wn-btn .wl{display:none}.wn-btn{padding:6px 10px}}
 .how{max-width:46em;padding-left:22px;margin:0 0 6px;display:grid;gap:8px}
 .how li{padding-left:4px}
 a.pick:hover{border-color:var(--k)}
+.maint summary{cursor:pointer;font-weight:700;color:var(--navy);margin-bottom:12px}
+.maint .how li{line-height:1.9}
 </style>
 </head>
 <body>
@@ -308,55 +334,34 @@ a.pick:hover{border-color:var(--k)}
   <div class="meter"><span class="pct-l">Brookdale Community College, <span id="cat"></span> catalog</span></div>
   <button class="theme-btn" id="themeBtn" aria-pressed="false"><span class="knob" aria-hidden="true"></span><span class="tl">Dark mode</span></button>
 </div></header>
+
 <div class="bwrap" id="top">
   <h1 class="bh1">Plan your classes, your career, and your next step.</h1>
-  <p class="hero-sub" style="max-width:46em">Pathway planners help Brookdale students map a program term by term, connect classes to careers, and bring a finished plan to an advisor. Students pick a planner below. Faculty can build one for any Brookdale program.</p>
-  <div class="cta"><a class="btn" href="#students">Find my program’s planner</a><a class="btn ghost" href="#faculty">Build a planner (faculty)</a></div>
+  <p class="hero-sub" style="max-width:46em">Pathway planners help Brookdale students map a program term by term, connect classes to careers, and bring a finished plan to an advisor. Pick your program below to start.</p>
+  <div class="cta"><a class="btn" href="#students">Find my program’s planner</a></div>
 
-  <section class="mod" id="students" style="--k:var(--navy)"><div class="mod-head"><div class="mod-num">01</div><div><h2>Planners for students</h2><p>Choose your program. Your answers save in your own browser, and nothing is sent anywhere.</p></div></div>
+  <section class="mod" id="students" style="--k:var(--navy)"><div class="mod-head"><div><h2>Planners for students</h2><p>Choose your program. Your answers save in your own browser, and nothing is sent anywhere.</p></div></div>
     <div class="filters"><input class="search" id="q" type="search" placeholder="Search programs" aria-label="Search planners"></div>
     <div class="grid" id="planners" style="grid-template-columns:repeat(auto-fill,minmax(290px,1fr))"></div>
     <div class="callout"><strong>Don’t see your program?</strong> Ask your instructor. Planners are added as faculty build them.</div>
   </section>
 
-  <section class="mod" id="faculty" style="--k:var(--violet)"><div class="mod-head"><div class="mod-num">02</div><div><h2>For faculty: build a planner</h2><p>The Pathway Pack Builder turns your catalog page and documents into a planner for your program. It takes one sitting, and you review everything before students see it.</p></div></div>
-    <ol class="how">
-      <li><b>Pick your program</b> from the <span class="n-prog"></span> programs in the catalog.</li>
-      <li><b>Copy the prompt</b> into Copilot Chat, ChatGPT, Claude, or Gemini, and attach your catalog page PDF and any other documents.</li>
-      <li><b>Paste the reply back.</b> The builder checks it and tells you what to fix.</li>
-      <li><b>Review and download</b> a one-file planner to share with students.</li>
-    </ol>
-    <div class="cta"><a class="btn" href="pathway-pack-builder.html">Open the Pathway Pack Builder</a></div>
-    <h3 class="block-h">Sample packs<small>A pack is the data file behind a planner. Open one in the builder to see how it is put together, or use it as a starting point.</small></h3>
-    <div class="linkrow" id="packs"></div>
-  </section>
 </div>
-<footer>Brookdale Pathway Planner. Planners are a planning aid built from the Brookdale Community College catalog; the official catalog and your advisor have the final word. This is a faculty-built tool and is separate from Student Planning in Self-Service.</footer>
+<footer>Brookdale Pathway Planner. Planners are a planning aid built from the Brookdale Community College catalog; the official catalog and your advisor have the final word. These planners are built by Brookdale faculty and are separate from Student Planning in Self-Service.</footer>
+<script src="planners.js"></script>
 <script>
-/* ===== Add a planner: copy a line, change the values. file = the planner's file name in this folder. ===== */
 const CATALOG="2026-27";
-const PROGRAM_COUNT=96;
-const PLANNERS=[
- {code:"ENGIN",name:"Engineering Program, A.S.",award:"A.S.",kind:"Transfer",file:"engineering-planner.html",pack:"engineering-pack.json",
-  blurb:"Choose a discipline, see the classes it adds, and plan your transfer to a four-year engineering school."},
- {code:"PLGLS",name:"Paralegal Studies Program, A.A.S.",award:"A.A.S.",kind:"Career",file:"paralegal-planner.html",pack:"paralegal-pack.json",
-  blurb:"Match kinds of legal work to your career studies choices, certifications, and workplaces."},
-  {code:"BUSAD",name:"Business Administration Program, A.S.",award:"A.S.",kind:"Transfer",file:"business-administration-planner.html",pack:"business-administration-pack.json",
-   blurb:"Pick business careers, choose your math and career studies classes with your transfer school in mind, and plan your transfer."},
-  {code:"SSPSY",name:"Social Sciences Program, Psychology Option, A.A.",award:"A.A.",kind:"Transfer",file:"psychology-planner.html",pack:"psychology-pack.json",
-   blurb:"See where a psychology degree leads, choose your general education and psychology classes, and plan your transfer."}
-];
+const PLANNERS=window.PLANNERS||[];
 (function(){
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const root=document.documentElement,tb=$('#themeBtn');
 function setTheme(t){root.dataset.theme=t;tb.setAttribute('aria-pressed',t==='dark');tb.querySelector('.tl').textContent=t==='dark'?'Light mode':'Dark mode';try{localStorage.setItem('bpp-theme',JSON.stringify(t));}catch(e){}}
 let th='light';try{th=JSON.parse(localStorage.getItem('bpp-theme'))||'light';}catch(e){}setTheme(th);
 tb.onclick=()=>setTheme(root.dataset.theme==='dark'?'light':'dark');
-$('#cat').textContent=CATALOG;$('.n-prog').textContent=PROGRAM_COUNT;
+$('#cat').textContent=CATALOG;
 function render(){const q=$('#q').value.trim().toLowerCase(),L=PLANNERS.filter(p=>!q||(p.name+' '+p.code+' '+p.blurb).toLowerCase().includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
   $('#planners').innerHTML=L.length?L.map(p=>`<a class="pick" href="${esc(p.file)}" style="text-decoration:none;color:inherit"><span class="id">${esc(p.code)}</span><h4 style="padding-right:0">${esc(p.name)}</h4><p>${esc(p.blurb)}</p><span class="meta"><span class="tagc match">Open planner</span><span class="tagc">${esc(p.kind)} program</span><span class="tagc">${esc(CATALOG)} catalog</span></span></a>`).join(''):'<div class="empty" style="grid-column:1/-1">No planner matches that search yet.</div>';}
 $('#q').oninput=render;$('#q').hidden=PLANNERS.length<7;render();
-$('#packs').innerHTML=PLANNERS.filter(p=>p.pack).map(p=>`<a href="${esc(p.pack)}" download>${esc(p.name)} pack (.json)</a>`).join('');
 })();
 </script>
 
