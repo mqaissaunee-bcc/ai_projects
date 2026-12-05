@@ -10,12 +10,25 @@ ai_projects/
 │   ├── index.html                     the tool
 │   └── data/26FA/sections.json        the feed it reads
 ├── data/raw/                          scraped spreadsheets, committed for provenance
+├── wire-decoder/
+│   ├── index.html                     the tool (built file)
+│   └── src/                           template, lesson data and build.py
 └── tools/
     ├── build_schedule_data.py         spreadsheet -> sections.json
     ├── scrape_schema.md               what the scraper must capture
     ├── sample_scrape.xlsx             five-row example in the expected shape
     └── test.js                        jsdom smoke test for the tool
 ```
+
+## Wire Decoder
+
+`wire-decoder/index.html` → https://mqaissaunee-bcc.github.io/ai_projects/wire-decoder/
+
+A packet-by-packet protocol explorer for networking and cybersecurity courses: 81 lessons and 448 packets covering the core web trip, network basics, application and management protocols, encryption, access and identity, twelve troubleshooting scenarios and four attack walkthroughs with a defender view. Each packet is decoded field by field next to its hex bytes. It also has a predict mode, side-by-side protocol comparisons, a glossary, a final quiz, Security+ and Network+ domain mapping, Wireshark filters and deep links (`#lesson/packet`).
+
+Packets are hand-built for teaching: layouts follow the RFCs and IEEE standards, addresses and values are invented, IP lengths and header checksums are computed, and TCP and UDP checksums are placeholders. The concept was inspired by Dilum Sanjaya's Protocol Explorer; all code, design and content here are original.
+
+To change a lesson, edit the files in `wire-decoder/src/` and run `python3 wire-decoder/src/build.py`, which rewrites `index.html`.
 
 ## Faculty Schedule Builder
 
